@@ -5,9 +5,9 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { URL } = require('node:url');
 
-const db = require('./src/db');
-const cfg = require('./src/config');
-const auth = require('./src/auth');
+const db = require('./db');
+const cfg = require('./config');
+const auth = require('./auth');
 const engine = require('./src/engine');
 
 const PORT = Number(process.env.PORT) || 3000;
