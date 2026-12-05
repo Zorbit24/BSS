@@ -11,8 +11,7 @@ const auth = require('./auth');
 const engine = require('./engine');
 
 const PORT = Number(process.env.PORT) || 3000;
-const PUBLIC_DIR = path.join(__dirname, 'public');
-
+const PUBLIC_DIR = __dirname;
 // Inisialisasi sektor NPC galaksi saat pertama kali berjalan
 engine.seedNpcGalaxy();
 
