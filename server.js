@@ -8,7 +8,7 @@ const { URL } = require('node:url');
 const db = require('./db');
 const cfg = require('./config');
 const auth = require('./auth');
-const engine = require('./src/engine');
+const engine = require('./engine');
 
 const PORT = Number(process.env.PORT) || 3000;
 const PUBLIC_DIR = path.join(__dirname, 'public');
