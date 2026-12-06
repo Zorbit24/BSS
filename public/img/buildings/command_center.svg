@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="48" viewBox="0 0 72 48">
+  <rect width="72" height="48" fill="#050a14"/>
+  <circle cx="21" cy="14" r="1.1" fill="#cfe6ff" opacity="0.85"/><circle cx="29" cy="19" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="32" cy="45" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="26" cy="42" r="0.7" fill="#cfe6ff" opacity="0.85"/><circle cx="4" cy="26" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="9" cy="42" r="1.1" fill="#cfe6ff" opacity="0.45"/><circle cx="30" cy="21" r="0.7" fill="#cfe6ff" opacity="0.85"/><circle cx="8" cy="18" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="23" cy="43" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="57" cy="9" r="0.7" fill="#cfe6ff" opacity="0.85"/><circle cx="64" cy="9" r="1.1" fill="#cfe6ff" opacity="0.45"/><circle cx="29" cy="20" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="60" cy="21" r="0.7" fill="#cfe6ff" opacity="0.85"/><circle cx="60" cy="14" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="49" cy="30" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="62" cy="28" r="1.1" fill="#cfe6ff" opacity="0.85"/>
+  <rect x="0" y="37" width="72" height="11" fill="#131e30"/><line x1="0" y1="37" x2="72" y2="37" stroke="#2d476e" stroke-width="1"/>
+    <polygon points="14,37 22,22 50,22 58,37" fill="#4b6485" stroke="#a6c8f0" stroke-width="1"/>
+    <rect x="28" y="12" width="16" height="25" fill="#6785ab" stroke="#d2e7ff" stroke-width="1"/>
+    <line x1="36" y1="4" x2="36" y2="12" stroke="#75d8ff" stroke-width="1.6"/>
+    <circle cx="36" cy="5" r="2.2" fill="#7df2ff"/>
+    <rect x="31" y="16" width="10" height="4" fill="#6ee2ff"/>
+    <rect x="33" y="28" width="6" height="9" fill="#172942"/>
+  
+  <rect x="0.5" y="0.5" width="71" height="47" fill="none" stroke="#2b4a78" stroke-width="1"/>
+</svg>
