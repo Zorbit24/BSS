@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#050a14"/>
+  <circle cx="54" cy="5" r="1.1" fill="#cfe6ff" opacity="0.85"/><circle cx="57" cy="18" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="16" cy="19" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="46" cy="60" r="0.7" fill="#cfe6ff" opacity="0.85"/><circle cx="22" cy="44" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="43" cy="32" r="1.1" fill="#cfe6ff" opacity="0.45"/><circle cx="38" cy="49" r="0.7" fill="#cfe6ff" opacity="0.85"/><circle cx="14" cy="51" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="43" cy="52" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="48" cy="50" r="0.7" fill="#cfe6ff" opacity="0.85"/><circle cx="51" cy="56" r="1.1" fill="#cfe6ff" opacity="0.45"/><circle cx="36" cy="37" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="39" cy="24" r="0.7" fill="#cfe6ff" opacity="0.85"/><circle cx="34" cy="21" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="41" cy="8" r="0.7" fill="#cfe6ff" opacity="0.45"/><circle cx="28" cy="51" r="1.1" fill="#cfe6ff" opacity="0.85"/>
+  
+    <defs>
+      <radialGradient id="pg_arid" cx="35%" cy="30%" r="68%">
+        <stop offset="0%" stop-color="#e8b66b"/>
+        <stop offset="58%" stop-color="#9c632d"/>
+        <stop offset="100%" stop-color="#3d220d"/>
+      </radialGradient>
+      <clipPath id="pc_arid">
+        <circle cx="32" cy="32" r="20"/>
+      </clipPath>
+    </defs>
+    
+    <circle cx="32" cy="32" r="22.5" fill="none" stroke="#f0b254" stroke-width="2" opacity="0.28"/>
+    <circle cx="32" cy="32" r="20" fill="url(#pg_arid)"/>
+    <g clip-path="url(#pc_arid)">
+      
+      <path d="M14,26 Q28,22 48,27" stroke="#f7cf8b" stroke-width="2.6" fill="none" opacity="0.45"/>
+      <path d="M13,35 Q30,39 50,33" stroke="#784419" stroke-width="3" fill="none" opacity="0.5"/>
+      <path d="M19,44 Q32,41 45,45" stroke="#f2c474" stroke-width="2" fill="none" opacity="0.4"/>
+      <ellipse cx="26" cy="29" rx="5" ry="2.2" fill="#824d1e" opacity="0.55"/>
+    
+      <circle cx="40" cy="38" r="21" fill="#00050d" opacity="0.32"/>
+    </g>
+    <circle cx="32" cy="32" r="20" fill="none" stroke="#f0b254" stroke-width="1" opacity="0.65"/>
+    
+  
+  <rect x="0.5" y="0.5" width="63" height="63" fill="none" stroke="#28456b" stroke-width="1"/>
+</svg>
